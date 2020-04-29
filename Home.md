@@ -1,8 +1,9 @@
 Welcome to the labs.satishk.com wiki!
 
 * AWS SNS HTTP request catch *
-<?php
 
+``
+<?php
 	$fp = fopen("temp_catch_sns_event.log", "a");
 	fwrite($fp, "------------" . date("Y-m-d H:i:s") . "\n");
 	fwrite($fp, print_r( $_GET, true) );
@@ -13,5 +14,5 @@ Welcome to the labs.satishk.com wiki!
 	}
 	fwrite($fp, print_r( $_SERVER, true) );	
 	fwrite($fp, "\n\n" );
-
 ?>
+``
